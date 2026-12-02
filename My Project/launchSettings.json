@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "projectionTestForms": {
+      "commandName": "Project",
+      "debugEngines": "managed,native"
+    }
+  }
+}
